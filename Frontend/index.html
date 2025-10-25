@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/1147679ae7.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Shop</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </div>
+        <div class="search_bar">
+            <input type="text" placeholder="Tìm kiếm sản phẩm...">
+            <button>Tìm</button>
+        </div>
+        <div class="other">
+            <a href="#">Giỏ hàng</a>
+            <a href="#">Đăng nhập</a>
+            <a href="#">Đăng kí</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Sidebar danh mục -->
+            <aside class="sidebar">
+                <h2>Danh mục</h2>
+                <ul class="menu">
+                    <li class="has-submenu">
+                        <a href="#">Thực phẩm tươi sống</a>
+                        <ul class="submenu">
+                            <li><a href="#">Thịt & Gia cầm</a></li>
+                            <li><a href="#">Thủy, hải sản</a></li>
+                            <li><a href="#">Rau củ quả tươi</a></li>
+                            <li><a href="#">Trứng & Sữa tươi</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#">Thực phẩm chế biến & đóng gói</a>
+                        <ul class="submenu">
+                            <li><a href="#">Đồ hộp</a></li>
+                            <li><a href="#">Thực phẩm đông lạnh</a></li>
+                            <li><a href="#">Bánh kẹo & snack</a></li>
+                            <li><a href="#">Đồ nướng & bột</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#">Gia dụng</a>
+                        <ul class="submenu">
+                            <li><a href="#">Chất tẩy rửa</a></li>
+                            <li><a href="#">Dụng cụ nhà bếp</a></li>
+                            <li><a href="#">Khác</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Sản phẩm từ sữa & phô mai</a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#">Đồ uống</a>
+                        <ul class="submenu">
+                            <li><a href="#">Nước giải khát</a></li>
+                            <li><a href="#">Đồ uống có cồn</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">Gia vị & phụ gia</a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#">Đồ gia dụng</a>
+                        <ul class="submenu">
+                            <li><a href="#">Vệ sinh nhà cửa</a></li>
+                            <li><a href="#">Đồ dùng gia đình</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Khung sản phẩm -->
+            <section class="products">
+                <h2>Sản phẩm nổi bật</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="images/apple.jpg" alt="Táo">
+                        <h3>Táo Mỹ</h3>
+                        <p>50.000đ / kg</p>
+                        <button>Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="images/milk.jpg" alt="Sữa">
+                        <h3>Sữa tươi</h3>
+                        <p>30.000đ / hộp</p>
+                        <button>Thêm vào giỏ</button>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="images/meat.jpg" alt="Thịt bò">
+                        <h3>Thịt heo</h3>
+                        <p>250.000đ / kg</p>
+                        <button>Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Website Bán Hàng</p>
+    </footer>
+</body>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const menuItems = document.querySelectorAll(".has-submenu > a");
+    menuItems.forEach(item => {
+        item.addEventListener("click", function(e) {
+            e.preventDefault();
+            const submenu = this.nextElementSibling;
+            submenu.style.display = submenu.style.display === "block" ? "none" : "block";
+        });
+    });
+});
+</script>
+</html>
